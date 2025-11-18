@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Espaço Essência</title>
+
+  <!-- FONTES -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=Josefin+Sans:wght@300;400&display=swap" rel="stylesheet">
+
+  <!-- BOOTSTRAP -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <body id="topo">
+
+  <style>
+    body {
+      background-color: #F9F8F6;
+      color: #3C3F3D;
+      font-family: 'Josefin Sans', sans-serif;
+      padding-top: 140px;
+      
+    }
+
+    html {
+  scroll-behavior: smooth;
+}
+
+    /* TÍTULO PRINCIPAL */
+    h1.site-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 300;
+      font-size: 2.6rem;
+      letter-spacing: 3px;
+      text-align: center;
+      color: #3B4A2F;
+      margin-bottom: 8px;
+    }
+
+    /* MENU */
+    nav.menu {
+      text-align: center;
+      margin-bottom: 100px;
+    }
+    nav.menu a {
+      color: #3B4A2F;
+      text-decoration: none;
+      margin: 0 16px;
+      font-size: 1rem;
+      font-weight: 300;
+      transition: 0.3s;
+    }
+    nav.menu a:hover {
+      opacity: 0.6;
+    }
+
+    /* TÍTULOS DAS SEÇÕES */
+    h2.section-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-weight: 300;
+      color: #3B4A2F;
+      font-size: 2rem;
+      margin-bottom: 40px;
+    }
+
+    /* TEXTO */
+    p {
+      font-weight: 300;
+      line-height: 1.8;
+      font-size: 1.05rem;
+    }
+
+    /* ESPAÇAMENTO ENTRE SEÇÕES */
+    section {
+      padding: 120px 0;
+    }
+
+    /* QUADRO DE FOTO */
+    .photo-frame {
+      background-color: #FFFFFF;
+      border: 1px solid #AEB8B1;
+      padding: 18px;
+      border-radius: 12px;
+    }
+
+    /* IMAGENS QUADRADAS */
+    .img-square {
+      width: 100%;
+      aspect-ratio: 1/1;
+      object-fit: cover;
+      border-radius: 12px;
+      transition: 0.3s ease;
+    }
+
+    /* EFEITO DE RELEVO (HOVER) — ADICIONADO */
+    .img-square:hover,
+    .img-square:active {
+      transform: scale(1.03);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+    }
+
+    footer {
+      background-color: #E8F1E2;
+      padding: 20px;
+      text-align: center;
+      color: #6D7B71;
+      font-size: 0.9rem;
+    }
+
+    /* Botão "voltar ao topo" */
+.btn-topo {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background: #99ad7f;
+  color: #fff;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  font-size: 22px;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  z-index: 9999;
+}
+
+/* Aparece quando o usuário desce (sem JavaScript!) */
+body:hover .btn-topo {
+  opacity: 1;
+}
+
+    html { scroll-behavior: smooth; }
+  </style>
+</head>
+<a href="#topo" class="btn-topo">
+  ↑
+</a>
+
+<body>
+
+<!-- TÍTULO + MENU -->
+<h1 class="site-title">ESPAÇO ESSÊNCIA</h1>
+
+<div style="width:100%; height:1px; background-color:#6D7B71; opacity:0.4; margin: 6px 0 35px 0;"></div>
+
+<nav class="menu">
+
+
+<nav class="menu">
+  <a href="#sobre">Quem sou eu</a>
+  <a href="#espaco">Sobre o Espaço</a>
+  <a href="#cortes">Cortes</a>
+  <a href="#finalizacao">Finalização</a>
+  <a href="#morena">Morena Iluminada</a>
+  <a href="#unhas">Unhas</a>
+   <a href="#endereco">Endereço</a>
+  <a href="#saibamais">Saiba Mais</a>
+
+</nav>
+
+<!-- QUEM SOU EU -->
+<section id="sobre" class="container">
+  <div class="row align-items-center">
+    <div class="col-md-5">
+      <div class="photo-frame"><img src="mamis.jpeg" class="img-fluid" alt="Angela"></div>
+    </div>
+    <div class="col-md-7">
+      <h2 class="section-title">QUEM SOU EU?</h2>
+      <p>Olá! Sou Angela, terapeuta capilar e especialista em cabelos cacheados e ondulados, com mais de 15 anos de experiência na área da beleza. Comecei minha carreira trabalhando com alisamentos e procedimentos químicos, mas logo percebi a importância do cuidado natural para a saúde capilar e pessoal.</p>
+      <p>Hoje, ofereço tratamentos personalizados para o couro cabeludo, cortes e finalizações específicas para cabelos cacheados e ondulados, além de iluminações naturais.</p>
+      <p>Também crio produtos 100% naturais e artesanais, feitos com ingredientes selecionados. Meu propósito é ajudar você a se reconectar com seus fios naturais, promovendo saúde, autoestima e cuidado consciente.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ESPAÇO ESSENCIA -->
+<section id="espaco" class="container">
+  <div class="row align-items-center flex-md-row-reverse">
+    <div class="col-md-5">
+      <div class="photo-frame"><img src="salao.jpg" class="img-fluid" alt="Espaço"></div>
+    </div>
+    <div class="col-md-7">
+      <h2 class="section-title">SOBRE O ESPAÇO ESSÊNCIA</h2>
+      <p>O Espaço Essência nasceu do desejo de resgatar o natural, a beleza real, o autocuidado e o bem-estar em cada detalhe.Aqui, tudo foi pensado para que você se sinta à vontade, acolhida e cuidada de forma leve e verdadeira.</p>
+      <p>Trabalhamos com produtos naturais e técnicas que respeitam o seu corpo, o seu cabelo e o seu tempo. Cada atendimento é único, feito com atenção e carinho, para realçar o que você tem de mais bonito: a sua essência.</p>
+      <p>Além dos cuidados capilares e terapias personalizadas, também oferecemos serviços de manicure, sempre prezando por qualidade, conforto e aquele toque especial que faz você sair daqui renovada.</p>
+      <p>O Essência é um cantinho para desacelerar, se cuidar e se reconectar com o que é natural, com você mesma!</p>
+    </div>
+  </div>
+</section>
+
+<!-- GALERIAS -->
+<section id="cortes" class="container">
+  <h2 class="section-title">CORTES</h2>
+  <div class="row g-4">
+    <div class="col-6 col-md-6"><img src="corte1.png" class="img-square" alt=""></div>
+    <div class="col-6 col-md-6"><img src="corte2.jpg" class="img-square" alt=""></div>
+  </div>
+</section>
+
+
+
+<section id="finalizacao" class="container">
+  <h2 class="section-title">FINALIZAÇÃO</h2>
+  <div class="row g-4">
+    <div class="col-6 col-md-6"><img src="finalizacao1.jpeg" class="img-square" alt=""></div>
+    <div class="col-6 col-md-6"><img src="finalizacao2.jpeg" class="img-square" alt=""></div>
+  </div>
+</section>
+
+<section id="morena" class="container">
+  <h2 class="section-title">MORENA ILUMINADA</h2>
+  <div class="row g-4">
+    <div class="col-6 col-md-6"><img src="iluminada1.jpg" class="img-square" alt=""></div>
+    <div class="col-6 col-md-6"><img src="iluminada2.jpeg" class="img-square" alt=""></div>
+  </div>
+</section>
+
+<section id="unhas" class="container">
+  <h2 class="section-title">UNHAS</h2>
+  <div class="row g-4">
+    <div class="col-6 col-md-6"><img src="unha1.jpeg" class="img-square" alt=""></div>
+    <div class="col-6 col-md-6"><img src="unha2.jpg" class="img-square" alt=""></div>
+  </div>
+</section>
+
+<section id="info-extra" class="container" style="padding: 100px 0;">
+
+  <!-- FRASE -->
+  <div style="border-top: 1px solid #DDE5D8; padding: 50px 0;">
+      <p style="
+        font-family: 'Cormorant Garamond', serif;
+        font-size: 1.3rem;
+        font-style: italic;
+        color: #6D7B71;
+        text-align: center;
+        margin: 0;
+      ">
+        “Essência é o que permanece quando tiramos o que é superficial.<br>
+        É a beleza na sua forma mais pura e natural.”
+      </p>
+  </div>
+
+  <section id="endereco" class="container">
+  <h2 class="section-title"></h2>
+
+  <!-- ENDEREÇO -->
+  <div style="border-top: 1px solid #DDE5D8; padding: 70px 0;">
+      <h3 style="
+        font-family: 'Josefin Sans', sans-serif;
+        letter-spacing: 2px;
+        color: #6D7B71;
+        font-size: 1rem;
+        margin-bottom: 10px;
+      ">
+      
+        ENDEREÇO
+      </h3>
+
+      <p style="font-size: 1.05rem; color:#3C3F3D;">
+        Rua Agenor Freire de Moraes, 43 - Sala 4 - Jardim Zaira, Mauá
+      </p>
+  </div>
+
+<section id="saibamais" class="container">
+  <h2 class="section-title"></h2>
+  <!-- SAIBA MAIS -->
+<div style="border-top: 1px solid #DDE5D8; padding: 70px 0; text-align: center;">
+    <h3 style="
+      font-family: 'Josefin Sans', sans-serif;
+      letter-spacing: 2px;
+      color: #6D7B71;
+      font-size: 1rem;
+      margin-bottom: 20px;
+    ">
+      SAIBA MAIS
+    </h3>
+
+    <p style="font-size: 1.05rem; color:#3C3F3D; max-width: 600px; margin: 0 auto 30px auto;">
+      Siga nas redes sociais, acompanhe novidades, promoções e conteúdos sobre autocuidado, terapias naturais e beleza consciente.
+    </p>
+
+    <!-- ÍCONES EXTERNOS -->
+    <div style="display: flex; justify-content: center; gap: 22px; margin-top: 20px;">
+
+        <a href="https://www.instagram.com/angelacachosterapiacapilar/" target="_blank">
+            <img src="logotipo-do-instagram.png" 
+                alt="Instagram" 
+                style="width: 28px; height: 28px; object-fit: contain;">
+        </a>
+
+        <a href="https://wa.me/5511947218951" target="_blank">
+            <img src="whatsapp.png" 
+                alt="WhatsApp" 
+                style="width: 28px; height: 28px; object-fit: contain;">
+        </a>
+
+    </div>
+</div>
+
+</section>
+
+<footer>
+  © 2025 Espaço Essência — Todos os direitos reservados.
+</footer>
+
+</body>
+</html>
